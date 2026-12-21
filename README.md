@@ -28,4 +28,4 @@ Completed four Java practice problems:
 2. Score Converter
 3. Thermostat Problem
 4. Water Supply Problem
-
+5. Change Coin Problem
