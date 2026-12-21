@@ -1,4 +1,4 @@
-package CapG_training;
+package CapG_training.Day1;
 
 import java.util.Scanner;
 /*3. Calendar Next-Day Date Rollover Calculator

@@ -1,17 +1,31 @@
 # BridgeLabz-CG-Traning
 
-DAY-1
-Completed all 4 problems of Day-1 of Training with Java
+This repository contains the Java practice problems I completed during the BridgeLabz training program.
 
-Problem_1: Tax Calculator,
-Problem_2: Shipments,
-Problem_3: CalenderProblem,
-Problem_4: Clock_Angle
+## Day 1
 
-DAY-2
-Completed 4 problems
+Completed four Java practice problems:
 
-Problem_1: Loan Approval,
-Problem_2: QuadraticEq,
-Problem_3: RoomBooking,
-Problem_4: RectangleOverlap
+1. Tax Calculator
+2. Shipments
+3. Calendar Problem
+4. Clock Angle
+
+## Day 2
+
+Completed four Java practice problems:
+
+1. Loan Approval
+2. Quadratic Equation
+3. Room Booking
+4. Rectangle Overlap
+
+## Day 3
+
+Completed four Java practice problems:
+
+1. Access Right Problem
+2. Score Converter
+3. Thermostat Problem
+4. Water Supply Problem
+
