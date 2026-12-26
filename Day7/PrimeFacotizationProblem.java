@@ -1,4 +1,4 @@
-package CapG_training;
+package CapG_training.Day7;
 
 public class PrimeFacotizationProblem {
     /*10. Number Factorization Prime Building Blocks Printer
