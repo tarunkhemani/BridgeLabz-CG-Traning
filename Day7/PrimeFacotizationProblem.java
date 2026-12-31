@@ -1,9 +1,14 @@
 package CapG_training.Day7;
 
+import java.util.ArrayList;
+import java.util.Scanner;
+
 public class PrimeFacotizationProblem {
     /*10. Number Factorization Prime Building Blocks Printer
 Scenario
-Math tutor Suresh breaks composite shipment IDs—such as 360—into their prime building blocks multiplied together (2, 2, 2, 3, 3, 5). Repeating division starting from divisor 2 cleanly strips every prime factor in ascending order.
+Math tutor Suresh breaks composite shipment IDs—such as 360—into their prime building
+blocks multiplied together (2, 2, 2, 3, 3, 5). Repeating division starting
+from divisor 2 cleanly strips every prime factor in ascending order.
 Print all prime factors of 360 in ascending sequence.
 1. Divide Out Repeatedly: While divisible by d, record d and divide n by d.
 2. Leftover Prime: If remaining n > 1 after checking up to sqrt(n), include it as the ending prime factor.
@@ -18,4 +23,16 @@ Sample Output
 
 
 Prime Factors of 360: [2, 2, 2, 3, 3, 5]*/
+
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list= new ArrayList<>();
+
+        Scanner sc=new Scanner(System.in);
+
+        int n=sc.nextInt();
+
+        
+
+    }
 }
